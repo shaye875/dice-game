@@ -1,6 +1,6 @@
 if __name__ == "__main__":
     from game import *
-    players = create_player()
+    players = create_player("AI")
     win = round_play(players)
     while True:
       if win == 1:

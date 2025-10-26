@@ -32,11 +32,11 @@ def tie_breaker():
         dice_1 = random.randint(1,6)
         print("now is 1 dice 1:",dice_1)
         dice_2 = random.randint(1,6)
-        print("dice 2 is:",dice_2)
+        print("dice 2 is:",dice_2,"the sum is",dice_1+dice_2)
         dice_3 = random.randint(1,6)
         print("now is 2 dice 1:",dice_3)
         dice_4 = random.randint(1,6)
-        print("dice 2 is:",dice_4)
+        print("dice 2 is:",dice_4,"the sum is",dice_3+dice_4)
         if dice_1+dice_2 > dice_3+dice_4:
             return 1
         elif dice_3+dice_4 > dice_1+dice_2:
